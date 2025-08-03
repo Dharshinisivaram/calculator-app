@@ -7,6 +7,9 @@ def do_subtraction(a, b):
 def do_multiplication(a, b):
     print("Result:", a * b)
 
+def area_of_rectangle(length,width):
+    return length * width
+
 
 def main():
     print("Welcome to the Calculator App!")
@@ -32,6 +35,7 @@ def main():
         do_Division(a, b):
     else:
         print("Invalid choice")
+        return
 
 if __name__ == "__main__":
     main()
