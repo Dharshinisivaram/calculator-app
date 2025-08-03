@@ -14,8 +14,10 @@ def main():
     print("1. Add")
     print("2. Subtract")
     print("3. multiply")
+    print("4. Division")
 
     input_choice = input("Please enter your choice (1 or 2 or 3): ")
+    input_choice = input("Please enter your choice (1 or 2 or 3 or 4): ")
 
     a = int(input("Enter first number: "))
     b = int(input("Enter second number: "))
@@ -26,6 +28,8 @@ def main():
         do_subtraction(a, b)
     elif input_choice == '3':
         do_multiplication(a, b)
+    elif input_choice == '4':
+        do_Division(a, b):
     else:
         print("Invalid choice")
 
